@@ -8,14 +8,3 @@ Welkom in mijn grid-layout wiki hierin kun je lekker makkelijk navigeren door mi
 
 * [Custom fonts icon fonts](https://github.com/OniWithTheHoodie/break-the-web/wiki/Custom-fonts-icon-fonts)
 
-* [Integreren](https://github.com/OniWithTheHoodie/layout-in-css/wiki/4.-Integreren-%F0%9F%93%83)
-
-* [Testen](https://github.com/OniWithTheHoodie/layout-in-css/wiki/5.-Testen-%F0%9F%A7%91%F0%9F%8F%BF%E2%80%8D%F0%9F%92%BB)
-
-## Navigeer door deze Repository heen.
-
-* [Code](https://github.com/OniWithTheHoodie/layout-in-css)
-
-* [Issues]()
-
-* [Github Projects]()
