@@ -2,7 +2,7 @@ Welkom in mijn grid-layout wiki hierin kun je lekker makkelijk navigeren door mi
 
 ## Navigeer door deze wiki heen. 
 
-* [Analyse](https://github.com/OniWithTheHoodie/layout-in-css/wiki/1.-Analyseren-%F0%9F%95%B5%F0%9F%8F%BE)
+* [[Performance test & Internet snelheid](https://github.com/OniWithTheHoodie/break-the-web/wiki/Performance-test-&-Internet-snelheid)](https://github.com/OniWithTheHoodie/layout-in-css/wiki/1.-Analyseren-%F0%9F%95%B5%F0%9F%8F%BE)
 
 * [Ontwerp](https://github.com/OniWithTheHoodie/layout-in-css/wiki/2.-Ontwerp-%E2%9C%8D%F0%9F%8F%BB)
 
