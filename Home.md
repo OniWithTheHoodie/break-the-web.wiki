@@ -6,7 +6,7 @@ Welkom in mijn grid-layout wiki hierin kun je lekker makkelijk navigeren door mi
 
 * [Afbeeldingen](https://github.com/OniWithTheHoodie/break-the-web/wiki/Afbeeldingen)
 
-* [Bouwen & Code](https://github.com/OniWithTheHoodie/layout-in-css/wiki/3.-Bouwen-%F0%9F%91%B7%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F)
+* [Custom fonts icon fonts](https://github.com/OniWithTheHoodie/break-the-web/wiki/Custom-fonts-icon-fonts)
 
 * [Integreren](https://github.com/OniWithTheHoodie/layout-in-css/wiki/4.-Integreren-%F0%9F%93%83)
 
