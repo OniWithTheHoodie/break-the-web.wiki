@@ -20,3 +20,9 @@ In mijn wiki kun je verder navigeren waar ik hier verder op in gaan met een klei
 
 3. [Custom fonts icon fonts](https://github.com/OniWithTheHoodie/break-the-web/wiki/Custom-fonts-icon-fonts)
 
+## DOD
+
+- [ ] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 _features_ onderzocht
+- [ ] Er is uitgezocht en gedocumenteerd welke problemen de _features_ kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
+- [ ] Er is uitgezocht en gedocumenteerd hoe je dit kunt testen (hoe kun je een _feature_ ‘uitzetten’ in je browser)
+- [ ] Er is uitgezocht en gedocumenteerd hoe je de problemen zou kunnen fixen
