@@ -34,6 +34,8 @@ LCP (Largest Contentful Paint) is slecht. Het duurt 6,6 seconden om de belangrij
 
 Er wordt aangegeven dat de afbeeldingen mogelijk een meer moderne indeling moeten krijgen. De meeste foto's hebben een bestandstype van png en jpeg, en WebP en AVIF zijn handige oplossingen die zorgen voor snellere downloads en minder dataverbruik. De website is gemaakt via WordPress, en er wordt aangegeven dat een handige plugin die gebruikt kan worden Prestatielab is, die jpeg- of png-afbeeldingen kan converteren naar WebP als die wordt ondersteund.
 
+**Oplossingen ?**
+
 Afbeeldingen het juiste formaat geven, zodat het de laadtijd bespaart voor mobiel, is essentieel. Een oplossing is om ze direct vanuit de mediabibliotheek in te laden.
 
 ![image](https://github.com/OniWithTheHoodie/break-the-web/assets/144009897/3a2bfa11-160d-4b8d-8514-9f8a79ae5ded)
@@ -90,7 +92,11 @@ De score voor desktop zag er niet goed uit; de prestatie zat op een score van 55
 
 FCP (First Contentful Paint) heeft een goede laadsnelheid. Binnen 4,0 seconde worden de eerste inhoudselementen van de pagina geladen en weergegeven, die kunnen bestaan uit foto's en tekst.
 
-Er worden links naar bronnen gebruikt, zoals Bootstrap, die de weergave blokkeren en de laadsnelheid vertragen. Een handige oplossing zou kunnen zijn om een slider te maken aan de hand van een unordered list (ongeordende lijst) en deze vervolgens te stylen.
+Er worden links naar bronnen gebruikt, zoals Bootstrap, die de weergave blokkeren en de laadsnelheid vertragen. 
+
+**Oplossingen ?**
+
+Een handige oplossing zou kunnen zijn om een slider te maken aan de hand van een unordered list (ongeordende lijst) en deze vervolgens te stylen.
 
 ![image](https://github.com/OniWithTheHoodie/break-the-web/assets/144009897/cdcc2e7c-02eb-41fc-b689-beb3766ce056)
 
@@ -115,6 +121,8 @@ LCP (Largest Contentful Paint) is slecht. Het duurt 32,5 seconden om de belangri
 Er wordt een diavoorstelling gebruikt waarin afbeeldingen zitten die niet het juiste formaat hebben, en er is ook een link verbonden aan JavaScript-code die niet wordt gebruikt, waardoor het JavaScript-document te groot is. Het is raadzaam om de afbeeldingen naar het juiste formaat te wijzigen en de ongebruikte JavaScript-code te verwijderen om de bestandsgrootte te optimaliseren.
 
 ![image](https://github.com/OniWithTheHoodie/break-the-web/assets/144009897/59c3090b-0945-4874-96c0-83d7382ae1b0)
+
+**Oplossingen ?**
 
 Het is hier ook handig om onnodige code eruit te halen, zodat het JavaScript-bestand kleiner wordt. Daarnaast is het belangrijk om de juiste afbeeldingsindeling en afmetingen mee te geven.
 
